@@ -30,6 +30,7 @@ Single-page static academic website, served by GitHub Pages from the `main` bran
 - To update one, replace the file keeping the same name, so the links on the site and elsewhere keep working.
 - The CV source is `files/cv.tex` (kept out of git by `.gitignore`, so only the PDF is published).
   - It uses EB Garamond and the site's navy, with `\entry{Title}{Date}{Details}` and `\paper{Title}{Details}` macros.
+  - In Pre-Doctoral Publications, linked titles are black (`\hypersetup{urlcolor=black}` in a group), so they look the same as titles without a link.
   - Build: copy it to a scratch folder, run `pdflatex cv.tex` twice, check it stays at 2 pages, then copy `cv.pdf` back to `files/`.
   - Update the "Last updated" footer date and keep co-authors, titles and abstracts consistent with `index.html`.
   - The CV must stay on 2 pages; with all abstracts it only just fits (margins 1.5/1.7 cm, tight section spacing). If new content pushes it to 3 pages, tighten spacing rather than shrinking the text, and tell the owner.
