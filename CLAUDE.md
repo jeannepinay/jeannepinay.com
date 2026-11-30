@@ -25,7 +25,7 @@ Single-page static academic website, served by GitHub Pages from the `main` bran
 
 ## PDFs
 - The CV and working-paper PDFs live in `files/` and are linked directly (they open in the browser, no Google Drive).
-  - `files/cv.pdf` is linked from the CV item in the top menu.
+  - `files/cv.pdf` is linked from the CV item in the top menu as `cv.pdf?v=YYYYMMDD`. Bump that date in `index.html`, `404.html` and `italian-elections/index.html` every time the CV changes, otherwise browsers keep showing the cached old PDF.
   - `files/colonial-roots-of-nationalism.pdf` is linked from the paper title.
 - To update one, replace the file keeping the same name, so the links on the site and elsewhere keep working.
 - The CV source is `files/cv.tex` (kept out of git by `.gitignore`, so only the PDF is published).
