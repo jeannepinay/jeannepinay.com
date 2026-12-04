@@ -27,7 +27,7 @@ Single-page static academic website, served by GitHub Pages from the `main` bran
 - The CV and working-paper PDFs live in `files/` and are linked directly (they open in the browser, no Google Drive).
   - `files/cv.pdf` is linked from the CV item in the top menu as `cv.pdf?v=YYYYMMDD`. Bump that date in `index.html`, `404.html` and `italian-elections/index.html` every time the CV changes, otherwise browsers keep showing the cached old PDF.
   - `files/colonial-roots-of-nationalism.pdf` is linked from the paper title.
-  - `files/impact-evaluation-somalia.pdf` (JDS paper, revised manuscript) is linked from its title on the site and in the CV.
+  - `files/impact-evaluation-somalia.pdf` (JDS paper, revised manuscript) is linked from its title on the site and in the CV, with a `?v=` date. When the owner drops a new version in `files/` (often as `Manuscript_revised_round3.pdf`), rename it to this name and bump that date in both places.
 - To update one, replace the file keeping the same name, so the links on the site and elsewhere keep working.
 - The CV source is `files/cv.tex` (kept out of git by `.gitignore`, so only the PDF is published).
   - It uses EB Garamond and the site's navy, with `\entry{Title}{Date}{Details}` and `\paper{Title}{Details}` macros.
