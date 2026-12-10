@@ -13,7 +13,7 @@ Single-page static academic website, served by GitHub Pages from the `main` bran
     - The Abstract button needs `aria-controls="abstract-NAME"` matching the abstract's id; the script at the bottom of the page handles opening and closing.
   - Publications and teaching are `.entry` blocks: title, co-authors, then journal in `<strong><em>` followed by the year or "forthcoming" in the same line (the owner does not want a separate date column). "Pre-doctoral publications" is a `.entries-note` label in grey capitals. Co-authors are written "with A, B, and C" without parentheses, in alphabetical order by surname, on the website and in the CV.
 - `<section id="teaching">` with the same `.entry` rows.
-- `<section id="media">` (after Teaching): press articles as `.entry` rows on one line: linked title, then "– <em>Outlet</em>, Month Year" in a `.plain` span (no co-authors).
+- `<section id="media">` (after Teaching): press articles as `.entry` rows on one line: linked title, then "– <strong><em>Outlet</em></strong>, Month Year" (outlet bold, on the site and in the CV) in a `.plain` span (no co-authors).
 - Footer: "Last updated <Month Year>". Update it whenever content changes.
 
 ## Other pages and files
