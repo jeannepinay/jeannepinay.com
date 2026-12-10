@@ -3,7 +3,7 @@
 Single-page static academic website, served by GitHub Pages from the `main` branch root, at https://jeannepinay.com (custom domain set in `CNAME`). No build step, no framework: edit `index.html` and `style.css` directly.
 
 ## Structure of index.html
-- Top bar: name and menu (Home, Research, Teaching, CV). Home scrolls back to the top (`#top`; on subpages it links to `/`). Publications are reached through Research (the owner removed the separate Publications item). The CV link lives only in this menu.
+- Top bar: name and menu (Home, Research, Teaching, Media, CV). Home scrolls back to the top (`#top`; on subpages it links to `/`). Publications are reached through Research (the owner removed the separate Publications item). The CV link lives only in this menu.
 - Banner: plain old world map (no text on it, the owner prefers it that way): Rumold Mercator, Orbis Terrae Compendiosa Descriptio, 1587 (Latin, public domain). The image is the Wikimedia Commons copy "Rumold Mercator, Orbis terrae compendiosa descriptio (FL27969723 2718451).jpg" (purple ornaments, sepia tones), cropped as a wide band across both hemispheres down to the equator. Do not swap it for a different map; the owner wants this one, ideally in higher resolution with a wide view that always includes Europe. Then the Marc Bloch quote with its English translation (`.quote-translation`).
 - About: portrait on the left, always exactly as tall as the biography block (the text sets the height; the photo is cropped with object-fit: cover; on phones it stacks at natural size); biography on the right, ending with a `.contact` row (LinkedIn and Google Scholar icons, email).
 - `<section id="research">` with `<h2 class="section-title">` and `<h3 class="sub-title">` sub-sections: Working Papers, Work in Progress, Publications (`id="publications"`).
@@ -13,6 +13,7 @@ Single-page static academic website, served by GitHub Pages from the `main` bran
     - The Abstract button needs `aria-controls="abstract-NAME"` matching the abstract's id; the script at the bottom of the page handles opening and closing.
   - Publications and teaching are `.entry` blocks: title, co-authors, then journal in `<strong><em>` followed by the year or "forthcoming" in the same line (the owner does not want a separate date column). "Pre-doctoral publications" is a `.entries-note` label in grey capitals. Co-authors are written "with A, B, and C" without parentheses, in alphabetical order by surname, on the website and in the CV.
 - `<section id="teaching">` with the same `.entry` rows.
+- `<section id="media">` (after Teaching): press articles as `.entry` rows on one line: linked title, then "– <em>Outlet</em>, Month Year" in a `.plain` span (no co-authors).
 - Footer: "Last updated <Month Year>". Update it whenever content changes.
 
 ## Other pages and files
