@@ -17,6 +17,7 @@ Single-page static academic website, served by GitHub Pages from the `main` bran
 - Footer: "Last updated <Month Year>". Update it whenever content changes.
 
 ## Other pages and files
+- `archive/` (gitignored, local only): papers taken off the site. `archive/offshore-oil-paper.html` holds the Offshore Oil (Senegal) paper's full HTML block and CV entry, with restore steps; it was removed from the website in December 2026 and goes back if the owner sends it to a journal. Its videos stay in `images/` (offshore-oil-small.mp4, offshore-oil.mp4). It is still listed in the CV.
 - `italian-elections/index.html`: page showing the Streamlit app (https://itapolitics.streamlit.app, hosted by Streamlit) in an iframe with `?embed=true`. The "Interactive maps" button of the Colonial Roots paper links here.
 - `404.html`: page shown by GitHub Pages for any missing address. Subpages and 404 use absolute paths (`/style.css`).
 - `home/index.html`: redirects the old Google Sites address jeannepinay.com/home to the home page.
@@ -39,7 +40,7 @@ Single-page static academic website, served by GitHub Pages from the `main` bran
 
 ## Paper animations
 - The page shows MP4 thumbnails; the enlarged view shows whatever `data-full` points to: a GIF (shown as an image) or an MP4 (played as a muted looping video).
-  - Colonial Roots and Offshore Oil: `NAME-small.mp4` thumbnail, original GIF enlarged.
+  - Colonial Roots: `NAME-small.mp4` thumbnail, full MP4 enlarged.
   - Europenses: the owner's own `images/muslim_raids.mp4` (1120x840, already light) is used both as thumbnail and enlarged view. When she supplies an updated MP4 with the same name, bump the `?v=` date on both `src` and `data-full` so browsers do not show the cached old video.
 - To convert a new GIF, compile and run the converter (needs only Xcode command line tools):
   `swiftc -O tools/gif2mp4.swift -o /tmp/gif2mp4`
