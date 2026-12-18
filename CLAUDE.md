@@ -17,7 +17,7 @@ Single-page static academic website, served by GitHub Pages from the `main` bran
 - Footer: "Last updated <Month Year>". Update it whenever content changes.
 
 ## Other pages and files
-- `archive/` (gitignored, local only): papers taken off the site. `archive/offshore-oil-paper.html` holds the Offshore Oil (Senegal) paper's full HTML block and CV entry, with restore steps; it was removed from the website in December 2026 and goes back if the owner sends it to a journal. Its videos stay in `images/` (offshore-oil-small.mp4, offshore-oil.mp4). It is still listed in the CV.
+- `archive/` (gitignored, local only): papers taken off the site. `archive/offshore-oil-paper.html` holds the Offshore Oil (Senegal) paper's full HTML block and CV entry, with restore steps; it was removed from the website in December 2026 and goes back if the owner sends it to a journal. Its videos stay in `images/` (offshore-oil-small.mp4, offshore-oil.mp4). It was removed from the CV too; its CV entry is at the bottom of the archive file.
 - `italian-elections/index.html`: page showing the Streamlit app (https://itapolitics.streamlit.app, hosted by Streamlit) in an iframe with `?embed=true`. The "Interactive maps" button of the Colonial Roots paper links here.
 - `404.html`: page shown by GitHub Pages for any missing address. Subpages and 404 use absolute paths (`/style.css`).
 - `home/index.html`: redirects the old Google Sites address jeannepinay.com/home to the home page.
@@ -36,6 +36,7 @@ Single-page static academic website, served by GitHub Pages from the `main` bran
   - In Pre-Doctoral Publications, linked titles are black (`\hypersetup{urlcolor=black}` in a group), so they look the same as titles without a link.
   - Build: copy it to a scratch folder, run `pdflatex cv.tex` twice, check it stays at 2 pages, then copy `cv.pdf` back to `files/`.
   - Update the "Last updated" footer date and keep co-authors, titles and abstracts consistent with `index.html`.
+  - A `\newpage` before Work in Progress keeps the Europenses title with its abstract (added when the Offshore Oil paper was removed); remove it if content is added to page 1 and check the page break again.
   - The CV must stay on 2 pages; with all abstracts it only just fits (margins 1.5/1.7 cm, tight section spacing). If new content pushes it to 3 pages, tighten spacing rather than shrinking the text, and tell the owner.
 
 ## Paper animations
