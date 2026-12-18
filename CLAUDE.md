@@ -23,6 +23,7 @@ Single-page static academic website, served by GitHub Pages from the `main` bran
 - `home/index.html`: redirects the old Google Sites address jeannepinay.com/home to the home page.
 - `fonts/`: EB Garamond and Lato served from the site (no Google Fonts requests, for visitor privacy). `fonts/fonts.css` must be linked before `style.css` on every page.
 - `analytics.js`: Google Analytics (GA4, measurement ID G-DVQKSZ3JN3) loaded on every page, included with `defer` on `index.html`, `italian-elections/index.html` and `404.html`. The owner chose not to show a cookie consent banner (she was told this is not GDPR-compliant). GoatCounter and Cloudflare Web Analytics were tried first; she could not set them up.
+  - Owner opt-out (Dec 2026): opening any page with `?notrack=1` stores `jp-notrack` in that browser's localStorage and GA is never loaded there; `?notrack=0` undoes it. A short notice confirms, and the parameter is removed from the address bar. It must be done once per browser/device, and again after clearing site data. GA is also never loaded on localhost (local preview). City data in GA is unreliable (the owner in Parma showed up as Vicenza), so IP-based exclusion was not used.
 - `sitemap.xml` and `robots.txt` for search engines; update `lastmod` in the sitemap when pages change. `index.html` also has schema.org Person data (JSON-LD) in the head; keep it in sync with affiliations and profiles.
 
 ## PDFs
